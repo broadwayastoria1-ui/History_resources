@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>History Class Resources</title>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Quicksand', sans-serif; /* A softer, modern font */
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #fce4ec; /* Lightest pink background */
+            color: #4a4a4a; /* Darker grey for readability */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 900px;
+            width: 90%;
+            margin: 30px auto;
+            background: #ffffff; /* White card background */
+            padding: 40px;
+            border-radius: 15px; /* Slightly more rounded corners */
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08); /* Softer shadow */
+            border-left: 8px solid #e1bee7; /* Lilac accent border */
+        }
+        h1 {
+            color: #8e24aa; /* Deep purple for main title */
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2.8em; /* Slightly larger title */
+            border-bottom: 2px dashed #f8bbd0; /* Dashed pink separator */
+            padding-bottom: 15px;
+            letter-spacing: 1px;
+        }
+        h2 {
+            color: #ab47bc; /* Medium purple for section titles */
+            margin-top: 35px;
+            margin-bottom: 18px;
+            font-size: 2.1em;
+            position: relative;
+            padding-left: 20px;
+            font-weight: 600; /* Bolder section titles */
+        }
+        h2::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 8px; /* Thicker accent bar */
+            height: 90%;
+            background-color: #fdd835; /* Pastel yellow accent */
+            border-radius: 4px;
+        }
+        p {
+            font-size: 1.15em;
+            color: #6a6a6a;
+            text-align: center;
+            margin-bottom: 30px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+            margin-bottom: 30px;
+        }
+        ul li {
+            background-color: #fffde7; /* Very light yellow for list items */
+            margin-bottom: 15px;
+            padding: 18px 25px;
+            border-radius: 10px;
+            border: 1px solid #ffe0b2; /* Light orange-pink border */
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            display: flex;
+            align-items: center;
+        }
+        ul li:hover {
+            transform: translateY(-5px); /* More pronounced lift on hover */
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+            background-color: #fff9c4; /* Slightly darker yellow on hover */
+        }
+        ul li strong {
+            color: #8e24aa; /* Deep purple for bold text */
+            margin-right: 10px;
+            min-width: 120px; /* Give strong a fixed minimum width */
+        }
+        ul li a {
+            color: #d81b60; /* Deep pink for links */
+            text-decoration: none;
+            flex-grow: 1;
+            word-break: break-all;
+            font-weight: 600;
+        }
+        ul li a:hover {
+            text-decoration: underline;
+            color: #c2185b; /* Slightly darker pink on hover */
+        }
+        .link-icon::before {
+            content: '✨'; /* Sparkle emoji for a gentle touch */
+            margin-right: 10px;
+            color: #fdd835; /* Yellow sparkle */
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>History Class Resources</h1>
+        <p>Explore these curated resources to aid your learning and research for history assignments.</p>
+
+        <h2>Mexican History</h2>
+        <ul>
+            <li><span class="link-icon"></span><strong>Mexican History I:</strong> <a href="https://portalacademico.cch.unam.mx/alumno/historiademexico1" target="_blank">https://portalacademico.cch.unam.mx/alumno/historiademexico1</a></li>
+            <li><span class="link-icon"></span><strong>Acervo INEHRM:</strong> <a href="https://www.inehrm.gob.mx/" target="_blank">https://www.inehrm.gob.mx/</a></li>
+            <li><span class="link-icon"></span><strong>Atlas de los Pueblos Indígenas de México:</strong> <a href="https://atlas.inpi.gob.mx/" target="_blank">https://atlas.inpi.gob.mx/</a></li>
+            <li><span class="link-icon"></span><strong>Memórica México (Historical Resources):</strong> <a href="https://memoricamexico.gob.mx/" target="_blank">https://memoricamexico.gob.mx/</a></li>
+        </ul>
+
+        <h2>World History</h2>
+        <ul>
+            <li><span class="link-icon"></span><strong>World History I:</strong> <a href="https://portalacademico.cch.unam.mx/alumno/historiauniversal1" target="_blank">https://portalacademico.cch.unam.mx/alumno/historiauniversal1</a></li>
+        </ul>
+
+        <h2>General Research & Libraries</h2>
+        <ul>
+            <li><span class="link-icon"></span><strong>Cervantes Virtual Library:</strong> <a href="https://www.cervantesvirtual.com/" target="_blank">https://www.cervantesvirtual.com/</a></li>
+            <li><span class="link-icon"></span><strong>Hemeroteca Nacional Digital de México:</strong> <a href="https://hndm.iib.unam.mx/index.php/es/" target="_blank">https://hndm.iib.unam.mx/index.php/es/</a></li>
+            <li><span class="link-icon"></span><strong>JSTOR Daily:</strong> <a href="https://daily.jstor.org/" target="_blank">https://daily.jstor.org/</a> (General site)</li>
+        </ul>
+    </div>
+</body>
+</html>
